@@ -39,8 +39,8 @@ This project automates tasks in Xero. It:
 Run command
 ```bash
 python xero_report.py validate \
---client-id=4C1C814C07D34E3C8F1351A31497095D \
---client-secret=zx5QB1reXAW0VW-AaCcK4kjjUO1dLfDR0gb9_VoD592XCP8g \
+--client-id=<CLIENT-ID> \
+--client-secret=<CLIENT-SECRET> \
 --refresh-token=<TOKEN_GOES_HERE> \
 --tenant-id=<TENANT_ID_GOES_HERE> \
 --start-time=<START_TIME_GOES_HERE> \
